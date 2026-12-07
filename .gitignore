@@ -1,0 +1,10 @@
+# Build output
+target/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
